@@ -1,21 +1,23 @@
-# OC Technician - Privacy Policy
+# OC Technician - Privacy policy
 
-Last updated: 5 December 2026. OC Technician is made by OC House (Zeeshan Riaz), Riyadh, Saudi Arabia. Contact: Overclockhouse@gmail.com
+Last updated: 5 December 2026. App by OC House (Zeeshan Riaz), Riyadh, Saudi Arabia. Contact: Overclockhouse@gmail.com
 
 ## What the app reads on your PC
-The app reads your hardware, drivers, Windows settings, temperatures and test results so it can check and fix your PC. This stays on your PC unless you choose to send a report.
+
+To check and fix your PC, OC Technician reads information from Windows on your own computer: hardware parts and their names, temperatures, usage, drivers, devices, Windows settings, network speed and security status. This stays on your PC. Settings are changed only when you press a button, and every change can be undone.
 
 ## What is sent to OC House
-A random device ID, the app version, the PC model and the plan state, so the free trial (once per computer) and paid plans work. If you buy a plan in the app, the name, bank account name and optional phone number and transfer photo you type in are sent so OC House can check the payment. OC House staff laptops send their job and PC-check reports to the shop owner.
 
-## Microphone, camera and screen tests
-The Speaker, mic and camera test works only on your PC. Sound and pictures are never recorded to a file, saved or sent.
+A random ID for this PC, the app version, the PC name and the city of your internet connection (to check the free trial or your plan). If you buy a plan inside the app: the name you type, the name on the bank account, an optional mobile number and an optional photo of the bank transfer. OC House staff who sign in also send their job and PC check reports to the shop. All of this goes over HTTPS to OC House's own server and is used only to run the app, the plans and the shop.
+
+## Microphone and camera
+
+The Speaker, mic and camera test uses your microphone and webcam only while you run it. Nothing is recorded to a file or sent anywhere.
 
 ## What we never do
-We do not sell or share your data with advertisers. We do not collect passwords, browsing history or personal files.
 
-## Changes made to your PC
-The app changes Windows only after you press a button, Windows asks for Administrator, and changed settings are backed up so you can undo them.
+We do not sell or share your data with advertisers. There are no ads and no trackers inside the app.
 
-## Deleting your data
-Email Overclockhouse@gmail.com with your device ID (shown in the app under Plans) and we delete your records within 30 days.
+## Your choices
+
+You can ask OC House to delete the data of your PC or your purchase at Overclockhouse@gmail.com. Uninstalling the app removes it and its local files from your PC.
